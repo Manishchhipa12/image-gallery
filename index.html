@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelVerse Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg"></div>
+
+    <!-- Hero Section -->
+    <header>
+
+        <h1>PixelVerse Gallery</h1>
+
+        <p>
+            Explore Beautiful Images with Amazing Animations
+        </p>
+
+        <input type="text" id="search" placeholder="Search Images...">
+
+    </header>
+
+    <!-- Filter Buttons -->
+
+    <section class="buttons">
+
+        <button class="active" data-filter="all">All</button>
+
+        <button data-filter="nature">Nature</button>
+
+        <button data-filter="city">City</button>
+
+        <button data-filter="travel">Travel</button>
+
+    </section>
+
+
+    <!-- Gallery -->
+
+    <section class="gallery">
+
+        <div class="card nature">
+            <img src="images/2.jpeg" alt="">
+            <div class="overlay">
+                <h3>Nature</h3>
+            </div>
+        </div>
+
+        <div class="card city">
+            <img src="images/3.jpeg" alt="">
+            <div class="overlay">
+                <h3>City</h3>
+            </div>
+        </div>
+
+        <div class="card travel">
+            <img src="images/5.jpeg" alt="">
+            <div class="overlay">
+                <h3>Travel</h3>
+            </div>
+        </div>
+
+        <div class="card nature">
+            <img src="images/11.jpeg" alt="">
+            <div class="overlay">
+                <h3>Nature</h3>
+            </div>
+        </div>
+
+        <div class="card city">
+            <img src="images/22.jpeg" alt="">
+            <div class="overlay">
+                <h3>City</h3>
+            </div>
+        </div>
+
+        <div class="card travel">
+            <img src="images/111.jpeg" alt="">
+            <div class="overlay">
+                <h3>Travel</h3>
+            </div>
+        </div>
+
+        <div class="card nature">
+            <img src="images/222.jpeg" alt="">
+            <div class="overlay">
+                <h3>Nature</h3>
+            </div>
+        </div>
+
+        <div class="card city">
+            <img src="images/1111.jpeg" alt="">
+            <div class="overlay">
+                <h3>City</h3>
+            </div>
+        </div>
+
+        <div class="card travel">
+            <img src="images/2222.jpeg" alt="">
+            <div class="overlay">
+                <h3>Travel</h3>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <img class="lightbox-img">
+
+        <button class="next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
